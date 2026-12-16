@@ -34,7 +34,7 @@ const slides = [
   },
   {
     image:
-      'https://hoghcgkenvzxcmiuqaou.supabase.co/storage/v1/object/public/psiquimed_images/slider_home/Casa_stairs_6_11zon.jpg',
+      'https://www.psiquimed.com/images/slider_home/Casa_stairs_6_11zon.jpg',
     title: 'Atención profesional centrada en ti',
     text: 'Evaluación y tratamiento en salud mental con un enfoque multidisciplinario, basado en evidencia científica',
   },
