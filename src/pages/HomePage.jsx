@@ -1,3 +1,4 @@
+import Documentation from '../components/container/Documentation';
 import EducationHome from '../components/container/EducationHome';
 import ReviewsHome from '../components/container/ReviewsHome';
 import ServicesHome from '../components/container/ServicesHome';
@@ -12,6 +13,7 @@ function HomePage() {
       <ServicesHome />
       <EducationHome />
       <ReviewsHome />
+      <Documentation />
     </>
   );
 }

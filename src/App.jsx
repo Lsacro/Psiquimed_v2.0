@@ -16,9 +16,22 @@ import Login from './pages/Login';
 import DashDoctors from './pages/DashDoctors';
 import PrivacyPolitics from './pages/PrivacyPolitics';
 import DashServices from './pages/DashServices';
+import Maintenance from './pages/Maintenance';
+import Consent from './pages/Consent';
+import SecurityPlan from './pages/SecurityPlan';
 
 function App() {
-  return (
+  const isOnMaintenance = false;
+  return isOnMaintenance ? (
+    <>
+      <ScrollToTop />
+      <Routes>
+        <Route element={<MainLayout />}>
+          <Route path='/' element={<Maintenance />} />
+        </Route>
+      </Routes>
+    </>
+  ) : (
     <>
       <ScrollToTop />
       <Routes>
@@ -30,6 +43,8 @@ function App() {
           <Route path='/articulo/:slug' element={<Article />} />
           <Route path='/contact' element={<Contact />} />
           <Route path='/privacy' element={<PrivacyPolitics />} />
+          <Route path='/consent' element={<Consent />} />
+          <Route path='/security-plan' element={<SecurityPlan />} />
         </Route>
         <Route>
           <Route path='/login' element={<Login />} />

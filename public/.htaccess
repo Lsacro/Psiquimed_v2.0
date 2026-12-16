@@ -9,3 +9,13 @@ RewriteCond %{REQUEST_FILENAME} !-d
 
 RewriteRule . /index.html [L]
 </IfModule>
+
+# Caché de imágenes para ahorrar memoria y ancho de banda en Hostinger
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType image/webp "access plus 1 year"
+  ExpiresByType image/jpeg "access plus 1 year"
+  ExpiresByType image/jpg "access plus 1 year"
+  ExpiresByType image/png "access plus 1 year"
+  ExpiresByType image/svg+xml "access plus 1 year"
+</IfModule>
